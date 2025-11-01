@@ -1,0 +1,6 @@
+D:\C#\C# Code\数据库\RestaurantManagementSystem_谢梦遥\Common\bin\Debug\Common.dll
+D:\C#\C# Code\数据库\RestaurantManagementSystem_谢梦遥\Common\bin\Debug\Common.pdb
+D:\C#\C# Code\数据库\RestaurantManagementSystem_谢梦遥\Common\obj\Debug\Common.csproj.AssemblyReference.cache
+D:\C#\C# Code\数据库\RestaurantManagementSystem_谢梦遥\Common\obj\Debug\Common.csproj.CoreCompileInputs.cache
+D:\C#\C# Code\数据库\RestaurantManagementSystem_谢梦遥\Common\obj\Debug\Common.dll
+D:\C#\C# Code\数据库\RestaurantManagementSystem_谢梦遥\Common\obj\Debug\Common.pdb
